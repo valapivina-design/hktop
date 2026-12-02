@@ -1,0 +1,26 @@
+# robots.txt for HireAHacker.top
+# Public pages are open to crawlers; AI training crawlers are blocked where noted,
+# while AI search crawlers stay allowed.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://hireahacker.top/sitemap.xml

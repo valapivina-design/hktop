@@ -1,0 +1,6 @@
+Contact: mailto:24forhire@protonmail.com
+Contact: https://wa.me/17373815959
+Expires: 2027-12-02T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://hireahacker.top/.well-known/security.txt
+Policy: https://hireahacker.top/terms.html

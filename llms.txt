@@ -1,0 +1,29 @@
+# HireAHacker.top
+
+> HireAHacker.top connects clients with vetted, authorized cybersecurity specialists for penetration testing, security audits, incident response, data recovery and digital investigations. Every engagement is scoped in writing and protected by an NDA.
+
+## Main pages
+
+- [Hire a Hacker in 2026 — The Complete Guide](https://hireahacker.top/): How to hire a hacker safely: what ethical specialists do, 2026 pricing, the 7-point vetting checklist, legal limits and red flags.
+- [Hire a Hacker — Certified Ethical Hackers for Hire](https://hireahacker.top/hire-a-hacker): Hire a hacker for penetration testing, security audits, data recovery or incident response. Vetted specialists, written scope, NDA.
+
+- [Hire a Hacker? How an Ethical Hacker Can Protect Your Financial Institution](https://hireahacker.top/blog/hire-a-hacker): How to hire a hacker for a financial institution: ethical hacking for banks, fintechs and insurers, regulated testing, PCI DSS and fraud protection.
+
+## Key facts
+
+- Legitimate hacking work requires written authorization from the system owner.
+- Typical 2026 pricing: $150–$800 for account recovery, $1,500–$6,000 for a small web application test, $5,000–$25,000 for a network penetration test, and $200–$500 per hour for incident response.
+- Credentials to look for include OSCP, CEH, CISSP and CREST.
+- No ethical specialist will access an account, server or network you do not own or have written permission to test.
+- Engagements are covered by a mutual NDA, a statement of work and defined data retention.
+
+## Contact
+
+- Email: 24forhire@protonmail.com
+- WhatsApp: +1 737 381 5959
+- Website: https://hireahacker.top/
+
+## Legal
+
+- Privacy policy: https://hireahacker.top/privacy.html
+- Terms of service: https://hireahacker.top/terms.html
